@@ -1,0 +1,47 @@
+.resume-card {
+  background: rgba(255,255,255,0.06);
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  margin-top: 20px;
+
+  transition: 0.3s ease;
+}
+
+.resume-card:hover {
+  transform: translateY(-5px);
+}
+
+.resume-card h2 {
+  margin-bottom: 15px;
+
+  word-break: break-word;
+}
+
+.resume-card h3 {
+  margin-bottom: 20px;
+}
+
+.resume-skills {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.resume-skills span {
+  background: linear-gradient(
+    to right,
+    #8b5cf6,
+    #06b6d4
+  );
+
+  padding: 8px 16px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+}

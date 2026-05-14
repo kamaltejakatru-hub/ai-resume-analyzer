@@ -1,0 +1,43 @@
+.upload-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.upload-card {
+  width: 500px;
+
+  background: rgba(255,255,255,0.06);
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  text-align: center;
+}
+
+.upload-card h1 {
+  margin-bottom: 30px;
+}
+
+.upload-card input {
+  width: 100%;
+
+  margin-bottom: 30px;
+}
+
+.upload-card button {
+  padding: 16px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(to right,#8b5cf6,#06b6d4);
+
+  color: white;
+}

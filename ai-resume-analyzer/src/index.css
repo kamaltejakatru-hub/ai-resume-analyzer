@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Poppins, sans-serif;
+
+  background:
+    linear-gradient(
+      135deg,
+      #111827,
+      #1f2937,
+      #0f172a
+    );
+
+    color: white;
+
+  min-height: 100vh;
+}
+
+body.dark {
+  background:
+    linear-gradient(
+      135deg,
+      #020617,
+      #000000,
+      #111827
+    );
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
